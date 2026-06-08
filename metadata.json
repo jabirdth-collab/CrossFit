@@ -1,0 +1,6 @@
+{
+  "name": "Cross Fit Studio",
+  "description": "Premium luxury fitness website for CrossFit Studio in Patliputra, Patna, featuring elite training programs, high-end equipment, professional trainer team profiles, Google reviews, customizable membership plans, and an interactive BMI calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

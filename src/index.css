@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-neon-green: #39FF14;
+  --color-neon-green-dim: #2edf10;
+  --color-luxury-black: #000000;
+  --color-luxury-dark: #0a0a0a;
+  --color-luxury-card: #121212;
+  --color-luxury-grey: #1c1c1c;
+  --color-luxury-border: #2c2c2c;
+  
+  --animate-glow-pulse: glow-pulse 2s infinite;
+}
+
+@keyframes glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(57, 255, 20, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 15px rgba(57, 255, 20, 0.6);
+  }
+}
+
+/* Custom styling for glassmorphic elements and premium neon text shadows */
+.text-glow {
+  text-shadow: 0 0 12px rgba(57, 255, 20, 0.45);
+}
+
+.text-glow-dim {
+  text-shadow: 0 0 8px rgba(57, 255, 20, 0.2);
+}
+
+.box-glow {
+  box-shadow: 0 0 25px rgba(57, 255, 20, 0.15);
+}
+
+.box-glow-strong {
+  box-shadow: 0 0 30px rgba(57, 255, 20, 0.35);
+}
+
+/* Custom glassmorphism variables */
+.glass-panel {
+  background: rgba(18, 18, 18, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-panel-neon {
+  background: rgba(10, 10, 10, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(57, 255, 20, 0.15);
+}
+
+/* Custom scrollbar stylings */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #1c1c1c;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #39FF14;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: var(--font-sans);
+}
